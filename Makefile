@@ -3,7 +3,7 @@ VERILATOR := verilator
 VERILATOR_FLAGS := --binary --trace-fst
 
 # Source files (prerequisites)
-SRCS := src/main.sv src/check_win.sv tb/tb_main_test.sv
+SRCS := src/main.sv src/check_win.sv src/update_cell.sv tb/tb_main_test.sv
 
 # Default compilation rule
 all: $(SRCS)

@@ -27,7 +27,7 @@ module tb_main_test;
     endtask
 
     task print_board(); // fix this function so it prints board correctly
-        $display("Board state: %p", board);
+        $display(board[0]);
     endtask
     
 
@@ -41,9 +41,9 @@ module tb_main_test;
         print_board();
         $display(result);
 
-        board[0] = 2'b01;
-        board[1] = 2'b01;
-        board[2] = 2'b01;
+        // board[0] = 2'b01; for testing
+        // board[1] = 2'b01;
+        // board[2] = 2'b01;
         print_board();
         repeat (2) @(posedge CLK);
         $display(result);

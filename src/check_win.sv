@@ -1,4 +1,4 @@
-module check_win(input logic [8:0][1:0] board, input CLK, input nRST, output logic [1:0] q);
+module check_win(input logic [8:0][1:0] board, output logic [1:0] winner);
     // when we do output logic [1:0] q, that means its 2 bits. 
     // explains packed and unpacked arrays:
     // https://verificationguide.com/systemverilog/systemverilog-packed-and-unpacked-array/
@@ -6,6 +6,8 @@ module check_win(input logic [8:0][1:0] board, input CLK, input nRST, output log
     // board[0] board[1] board[2]
     // board[3] board[4] board[5]
     // board[6] board[7] board[8]
+    //
+
     logic [1:0] win_comb;
 
     always_comb begin
