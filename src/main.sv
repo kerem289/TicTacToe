@@ -1,4 +1,4 @@
-module main(input CLK, input nRST, input logic [8:0][1:0] board, output logic [1:0] out);
+module main(input CLK, input nRST, input logic [8:0][1:0] board, output logic [1:0] out, output logic game_done);
     typedef enum logic[2:0] {
         IDLE = 3'd0,
         X_PLAY = 3'd1,
@@ -6,12 +6,14 @@ module main(input CLK, input nRST, input logic [8:0][1:0] board, output logic [1
         CHECK_WIN = 3'd3,
         FINISH = 3'd4
     } state_t;
-    
+    // take board as input so its easy to debug for now...
+    //
     state_t state, next_state;
     
-    logic[1:0] winner;
-
-    logic[3:0] position; // position of the variable we want to update. Right now we are not dynamically changing this. WE MUST!!!
+    logic[1:0] winner; // who wins: 0 nobody, 1 X, 2 O
+    logic[3:0] move_pos; // position of the variable we want to update. Right now we are not dynamically changing this. WE MUST!!!
+    
+    
     logic update_signal;
     logic turn;
     logic did_it_get_updated;
@@ -19,9 +21,7 @@ module main(input CLK, input nRST, input logic [8:0][1:0] board, output logic [1
 
     check_win checkWin (
         .board (board),
-        .CLK (CLK),
-        .nRST (nRST),
-        .q (winner)
+        .winner (winner)
     );
     
     update_cell updateCell (
