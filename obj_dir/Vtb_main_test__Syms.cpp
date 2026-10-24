@@ -18,7 +18,7 @@ Vtb_main_test__Syms::Vtb_main_test__Syms(VerilatedContext* contextp, const char*
     , TOP{this, namep}
 {
         // Check resources
-        Verilated::stackCheck(18);
+        Verilated::stackCheck(53);
     // Configure time unit / time precision
     _vm_contextp__->timeunit(-12);
     _vm_contextp__->timeprecision(-12);

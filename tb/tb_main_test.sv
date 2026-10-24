@@ -1,53 +1,83 @@
 module tb_main_test;
 
     logic CLK = 0, nRST;
-    logic [8:0][1:0] board; // 9 slot array with each element being 2 bits
-    logic [1:0] result;
-    
-    main DUT(
+    logic [3:0] move_pos;
+    logic move_req;
+    logic [8:0][1:0] board;
+    logic [1:0] out;
+    logic turn_out;
+    logic game_done; // when game is done
+
+    main DUT (
         .CLK (CLK),
         .nRST (nRST),
+        .move_pos (move_pos),
+        .move_req (move_req),
         .board (board),
-        .out (result)
-        );
+        .out (out),
+        .turn_out (turn_out),
+        .game_done (game_done)
+    );
 
-    always #(10) CLK = ~CLK; // invert CLK, 20ns period
-    task initialize_board();
-        // defined like this so that we can change initial board values if
-        // wanted (could have used for loop)
-        board[0] = 2'b0;
-        board[1] = 2'b0;
-        board[2] = 2'b0;
-        board[3] = 2'b0;
-        board[4] = 2'b0;
-        board[5] = 2'b0;
-        board[6] = 2'b0;
-        board[7] = 2'b0;
-        board[8] = 2'b0;
+    always #(10) CLK = ~CLK;
+
+    task print_board();
+        begin
+            $display(" [%d|%d|%d] ", board[0], board[1], board[2]);
+            $display(" [%d|%d|%d] ", board[3], board[4], board[5]);
+            $display(" [%d|%d|%d] ", board[6], board[7], board[8]);
+            $display("----------------");
+            $display("game done: %d", game_done);
+        end
     endtask
 
-    task print_board(); // fix this function so it prints board correctly
-        $display(board[0]);
+    task reset_dut();
+        begin
+            nRST     = 1'b0;
+            move_pos = 4'd0;
+            move_req = 1'b0;
+            @(posedge CLK);
+            nRST     = 1'b1;
+            $display("[TB] --- System Reset Asserted & Released ---");
+        end
     endtask
-    
+
+    task play_move(input logic [3:0] pos);
+        begin
+            @(posedge CLK);
+            move_pos = pos; // move request position
+            move_req = 1'b1; // request move
+            $display("[TB] Playing Move: Player %s at Position %d",
+                     (turn_out == 1'b0) ? "X" : "O", pos); // which player playing where
+            @(posedge CLK);
+            move_req = 1'b0;
+            @(posedge CLK);
+            @(posedge CLK);
+            print_board();
+        end
+    endtask
+
 
     initial begin
         $fflush();
         nRST = 1'b0;
-        initialize_board();
-        repeat (2) @(posedge CLK); // wait for 2 clock cycle so it can sync and release reset after
+        reset_dut();
+        @(posedge CLK);
+        @(posedge CLK);
         nRST = 1'b1;
-        @(posedge CLK); // wait another cycle
+        @(posedge CLK);
         print_board();
-        $display(result);
-
-        // board[0] = 2'b01; for testing
-        // board[1] = 2'b01;
-        // board[2] = 2'b01;
-        print_board();
-        repeat (2) @(posedge CLK);
-        $display(result);
+        play_move(5); // X (1) to 5
+        play_move(4); // O (0) to 4
+        play_move(1); // X to 1
+        play_move(10); // nothing
+        play_move(8); // O to 8
+        play_move(5); // nothing happens
+        play_move(3); // X to 3
+        play_move(0); // O to 0 and win (game_done = 0 for some reason?)
+        @(posedge CLK);
+        $display("%d", game_done); // this prints game_done = 1
+        play_move(2); // should not be possible, X to 2 (board does not update)
         $finish;
     end
-
 endmodule

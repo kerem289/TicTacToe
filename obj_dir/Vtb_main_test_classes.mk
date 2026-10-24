@@ -30,6 +30,7 @@ VM_CLASSES_FAST += \
 
 # Generated module classes, non-fast-path, compile with low/medium optimization
 VM_CLASSES_SLOW += \
+	Vtb_main_test__ConstPool_0 \
 	Vtb_main_test___024root__Slow \
 	Vtb_main_test___024root__DepSet_h6e1e771b__0__Slow \
 	Vtb_main_test___024root__DepSet_h013fa41e__0__Slow \

@@ -6,11 +6,12 @@
 void Vtb_main_test___024root__traceDeclTypesSub0(VerilatedFst* tracep) {
     {
         const char* __VenumItemNames[]
-        = {"IDLE", "X_PLAY", "O_PLAY", "CHECK_WIN", 
+        = {"IDLE", "X_PLAY", "O_PLAY", "WAIT_UPDATE", 
+                                "WAIT_CHECK", "EVAL_WIN", 
                                 "FINISH"};
         const char* __VenumItemValues[]
-        = {"0", "1", "10", "11", "100"};
-        tracep->declDTypeEnum(1, "main.state_t", 5, 3, __VenumItemNames, __VenumItemValues);
+        = {"0", "1", "10", "11", "100", "101", "110"};
+        tracep->declDTypeEnum(1, "main.state_t", 7, 3, __VenumItemNames, __VenumItemValues);
     }
 }
 

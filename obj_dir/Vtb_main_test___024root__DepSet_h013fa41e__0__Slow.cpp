@@ -81,7 +81,8 @@ VL_ATTR_COLD void Vtb_main_test___024root___dump_triggers__stl(Vtb_main_test___0
 }
 #endif  // VL_DEBUG
 
-void Vtb_main_test___024root___act_sequent__TOP__0(Vtb_main_test___024root* vlSelf);
+VL_ATTR_COLD void Vtb_main_test___024root___stl_sequent__TOP__0(Vtb_main_test___024root* vlSelf);
+VL_ATTR_COLD void Vtb_main_test___024root____Vm_traceActivitySetAll(Vtb_main_test___024root* vlSelf);
 
 VL_ATTR_COLD void Vtb_main_test___024root___eval_stl(Vtb_main_test___024root* vlSelf) {
     (void)vlSelf;  // Prevent unused variable warning
@@ -90,8 +91,176 @@ VL_ATTR_COLD void Vtb_main_test___024root___eval_stl(Vtb_main_test___024root* vl
     auto& vlSelfRef = std::ref(*vlSelf).get();
     // Body
     if ((1ULL & vlSelfRef.__VstlTriggered.word(0U))) {
-        Vtb_main_test___024root___act_sequent__TOP__0(vlSelf);
+        Vtb_main_test___024root___stl_sequent__TOP__0(vlSelf);
+        Vtb_main_test___024root____Vm_traceActivitySetAll(vlSelf);
     }
+}
+
+extern const VlUnpacked<CData/*2:0*/, 256> Vtb_main_test__ConstPool__TABLE_h3b9b025f_0;
+extern const VlUnpacked<CData/*0:0*/, 256> Vtb_main_test__ConstPool__TABLE_h1768c23e_0;
+
+VL_ATTR_COLD void Vtb_main_test___024root___stl_sequent__TOP__0(Vtb_main_test___024root* vlSelf) {
+    (void)vlSelf;  // Prevent unused variable warning
+    Vtb_main_test__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtb_main_test___024root___stl_sequent__TOP__0\n"); );
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Init
+    CData/*7:0*/ __Vtableidx1;
+    __Vtableidx1 = 0;
+    // Body
+    vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb = 0U;
+    vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+    if ((((0U != (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg)) 
+          & ((3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg) 
+             == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                       >> 2U)))) & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                           >> 2U)) 
+                                    == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                              >> 4U))))) {
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb 
+            = (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg);
+    }
+    if ((((0U != (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                        >> 6U))) & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                           >> 6U)) 
+                                    == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                              >> 8U)))) 
+         & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                   >> 8U)) == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                     >> 0xaU))))) {
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb 
+            = (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                     >> 6U));
+    }
+    if ((((0U != (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                        >> 0xcU))) & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                             >> 0xcU)) 
+                                      == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                                >> 0xeU)))) 
+         & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                   >> 0xeU)) == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                       >> 0x10U))))) {
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb 
+            = (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                     >> 0xcU));
+    }
+    if ((((0U != (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg)) 
+          & ((3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg) 
+             == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                       >> 6U)))) & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                           >> 6U)) 
+                                    == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                              >> 0xcU))))) {
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb 
+            = (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg);
+    }
+    if ((((0U != (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                        >> 2U))) & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                           >> 2U)) 
+                                    == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                              >> 8U)))) 
+         & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                   >> 8U)) == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                     >> 0xeU))))) {
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb 
+            = (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                     >> 2U));
+    }
+    if ((((0U != (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                        >> 4U))) & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                           >> 4U)) 
+                                    == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                              >> 0xaU)))) 
+         & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                   >> 0xaU)) == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                       >> 0x10U))))) {
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb 
+            = (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                     >> 4U));
+    }
+    if ((((0U != (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg)) 
+          & ((3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg) 
+             == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                       >> 8U)))) & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                           >> 8U)) 
+                                    == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                              >> 0x10U))))) {
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb 
+            = (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg);
+    }
+    if ((((0U != (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                        >> 4U))) & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                           >> 4U)) 
+                                    == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                              >> 8U)))) 
+         & ((3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                   >> 8U)) == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                     >> 0xcU))))) {
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb 
+            = (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                     >> 4U));
+    }
+    if ((0U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb))) {
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 1U;
+        vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__unnamedblk3__DOT__j = 9U;
+        if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+        }
+        if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                          >> 2U)))) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+        }
+        if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                          >> 4U)))) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+        }
+        if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                          >> 6U)))) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+        }
+        if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                          >> 8U)))) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+        }
+        if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                          >> 0xaU)))) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+        }
+        if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                          >> 0xcU)))) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+        }
+        if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                          >> 0xeU)))) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+        }
+        if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                          >> 0x10U)))) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = 0U;
+        }
+        if (vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full) {
+            vlSelfRef.tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb = 3U;
+        }
+    }
+    __Vtableidx1 = ((((IData)(vlSelfRef.tb_main_test__DOT__move_req) 
+                      << 7U) | (((IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__did_it_get_updated) 
+                                 << 6U) | ((IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__current_player) 
+                                           << 5U))) 
+                    | (((IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__winner_q) 
+                        << 3U) | (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
+    vlSelfRef.tb_main_test__DOT__DUT__DOT__next_state 
+        = Vtb_main_test__ConstPool__TABLE_h3b9b025f_0
+        [__Vtableidx1];
+    vlSelfRef.tb_main_test__DOT__DUT__DOT__update_signal 
+        = Vtb_main_test__ConstPool__TABLE_h1768c23e_0
+        [__Vtableidx1];
+    vlSelfRef.tb_main_test__DOT__DUT__DOT__updateCell__DOT__move_valid 
+        = ((IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__update_signal) 
+           & ((9U > (IData)(vlSelfRef.tb_main_test__DOT__move_pos)) 
+              & (0U == ((0x11U >= (0x1fU & VL_SHIFTL_III(5,5,32, (IData)(vlSelfRef.tb_main_test__DOT__move_pos), 1U)))
+                         ? (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                                  >> (0x1fU & VL_SHIFTL_III(5,5,32, (IData)(vlSelfRef.tb_main_test__DOT__move_pos), 1U))))
+                         : 0U))));
 }
 
 VL_ATTR_COLD void Vtb_main_test___024root___eval_triggers__stl(Vtb_main_test___024root* vlSelf);
@@ -156,6 +325,16 @@ VL_ATTR_COLD void Vtb_main_test___024root___dump_triggers__nba(Vtb_main_test___0
 }
 #endif  // VL_DEBUG
 
+VL_ATTR_COLD void Vtb_main_test___024root____Vm_traceActivitySetAll(Vtb_main_test___024root* vlSelf) {
+    (void)vlSelf;  // Prevent unused variable warning
+    Vtb_main_test__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtb_main_test___024root____Vm_traceActivitySetAll\n"); );
+    auto& vlSelfRef = std::ref(*vlSelf).get();
+    // Body
+    vlSelfRef.__Vm_traceActivity[0U] = 1U;
+    vlSelfRef.__Vm_traceActivity[1U] = 1U;
+}
+
 VL_ATTR_COLD void Vtb_main_test___024root___ctor_var_reset(Vtb_main_test___024root* vlSelf) {
     (void)vlSelf;  // Prevent unused variable warning
     Vtb_main_test__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
@@ -164,12 +343,25 @@ VL_ATTR_COLD void Vtb_main_test___024root___ctor_var_reset(Vtb_main_test___024ro
     // Body
     vlSelf->tb_main_test__DOT__CLK = VL_RAND_RESET_I(1);
     vlSelf->tb_main_test__DOT__nRST = VL_RAND_RESET_I(1);
-    vlSelf->tb_main_test__DOT__board = VL_RAND_RESET_I(18);
-    vlSelf->tb_main_test__DOT__result = VL_RAND_RESET_I(2);
+    vlSelf->tb_main_test__DOT__move_pos = VL_RAND_RESET_I(4);
+    vlSelf->tb_main_test__DOT__move_req = VL_RAND_RESET_I(1);
+    vlSelf->tb_main_test__DOT__out = VL_RAND_RESET_I(2);
     vlSelf->tb_main_test__DOT__DUT__DOT__state = VL_RAND_RESET_I(3);
     vlSelf->tb_main_test__DOT__DUT__DOT__next_state = VL_RAND_RESET_I(3);
-    vlSelf->tb_main_test__DOT__DUT__DOT__winner = VL_RAND_RESET_I(2);
+    vlSelf->tb_main_test__DOT__DUT__DOT__board_reg = VL_RAND_RESET_I(18);
+    vlSelf->tb_main_test__DOT__DUT__DOT__updated_board = VL_RAND_RESET_I(18);
+    vlSelf->tb_main_test__DOT__DUT__DOT__winner_q = VL_RAND_RESET_I(2);
+    vlSelf->tb_main_test__DOT__DUT__DOT__update_signal = VL_RAND_RESET_I(1);
+    vlSelf->tb_main_test__DOT__DUT__DOT__did_it_get_updated = VL_RAND_RESET_I(1);
+    vlSelf->tb_main_test__DOT__DUT__DOT__current_player = VL_RAND_RESET_I(1);
     vlSelf->tb_main_test__DOT__DUT__DOT__checkWin__DOT__win_comb = VL_RAND_RESET_I(2);
+    vlSelf->tb_main_test__DOT__DUT__DOT__checkWin__DOT__board_full = VL_RAND_RESET_I(1);
+    vlSelf->tb_main_test__DOT__DUT__DOT__checkWin__DOT__unnamedblk3__DOT__j = 0;
+    vlSelf->tb_main_test__DOT__DUT__DOT__updateCell__DOT__move_valid = VL_RAND_RESET_I(1);
+    vlSelf->tb_main_test__DOT__DUT__DOT__updateCell__DOT____Vlvbound_hf936dbe7__0 = VL_RAND_RESET_I(2);
     vlSelf->__Vtrigprevexpr___TOP__tb_main_test__DOT__CLK__0 = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigprevexpr___TOP__tb_main_test__DOT__nRST__0 = VL_RAND_RESET_I(1);
+    for (int __Vi0 = 0; __Vi0 < 2; ++__Vi0) {
+        vlSelf->__Vm_traceActivity[__Vi0] = 0;
+    }
 }

@@ -5,6 +5,7 @@
 #include "Vtb_main_test___024root__DepSet_h013fa41e__0.cpp"
 #include "Vtb_main_test__main.cpp"
 #include "Vtb_main_test__Trace__0.cpp"
+#include "Vtb_main_test__ConstPool_0.cpp"
 #include "Vtb_main_test___024root__Slow.cpp"
 #include "Vtb_main_test___024root__DepSet_h6e1e771b__0__Slow.cpp"
 #include "Vtb_main_test___024root__DepSet_h013fa41e__0__Slow.cpp"

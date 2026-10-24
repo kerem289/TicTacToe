@@ -11,7 +11,8 @@ Vtb_main_test__ALL.o: Vtb_main_test__ALL.cpp Vtb_main_test.cpp \
  /usr/share/verilator/include/verilated_trace.h \
  Vtb_main_test___024root__DepSet_h6e1e771b__0.cpp \
  Vtb_main_test___024root__DepSet_h013fa41e__0.cpp Vtb_main_test__main.cpp \
- Vtb_main_test__Trace__0.cpp Vtb_main_test___024root__Slow.cpp \
+ Vtb_main_test__Trace__0.cpp Vtb_main_test__ConstPool_0.cpp \
+ Vtb_main_test___024root__Slow.cpp \
  Vtb_main_test___024root__DepSet_h6e1e771b__0__Slow.cpp \
  Vtb_main_test___024root__DepSet_h013fa41e__0__Slow.cpp \
  Vtb_main_test__Syms.cpp Vtb_main_test__Trace__0__Slow.cpp \
