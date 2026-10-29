@@ -27,7 +27,7 @@ module tb_main_test;
             $display(" [%d|%d|%d] ", board[3], board[4], board[5]);
             $display(" [%d|%d|%d] ", board[6], board[7], board[8]);
             $display("----------------");
-            $display("game done: %d", game_done);
+            $display("game done: %d", game_done); // is not updating on time, fix this
         end
     endtask
 

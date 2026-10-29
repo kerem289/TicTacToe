@@ -1,7 +1,3 @@
-// -----------------------------------------------------------------------------
-// File: main.sv
-// Description: Top-level Tic-Tac-Toe FSM and datapath controller.
-// -----------------------------------------------------------------------------
 module main (
     input  logic              CLK,
     input  logic              nRST,

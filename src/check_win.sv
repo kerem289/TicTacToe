@@ -1,12 +1,3 @@
-// -----------------------------------------------------------------------------
-// File: check_win.sv
-// Description: Evaluates 3x3 Tic-Tac-Toe board for win or draw conditions.
-// Output encoding (q):
-//   2'b00: Game in progress (no winner)
-//   2'b01: Player X won
-//   2'b10: Player O won
-//   2'b11: Draw / Board full with no winner
-// -----------------------------------------------------------------------------
 module check_win (
     input  logic              CLK,
     input  logic              nRST,
@@ -43,7 +34,6 @@ module check_win (
             win_comb = board[2];
         end
 
-        // 4. Check Draw Condition (all cells occupied and no winner)
         if (win_comb == 2'b00) begin
             board_full = 1'b1;
             for (int j = 0; j < 9; j++) begin
