@@ -6,6 +6,7 @@
 #include "Vtb_main_test___024root.h"
 
 VL_ATTR_COLD void Vtb_main_test___024root___eval_static__TOP(Vtb_main_test___024root* vlSelf);
+VL_ATTR_COLD void Vtb_main_test___024root____Vm_traceActivitySetAll(Vtb_main_test___024root* vlSelf);
 
 VL_ATTR_COLD void Vtb_main_test___024root___eval_static(Vtb_main_test___024root* vlSelf) {
     (void)vlSelf;  // Prevent unused variable warning
@@ -14,6 +15,7 @@ VL_ATTR_COLD void Vtb_main_test___024root___eval_static(Vtb_main_test___024root*
     auto& vlSelfRef = std::ref(*vlSelf).get();
     // Body
     Vtb_main_test___024root___eval_static__TOP(vlSelf);
+    Vtb_main_test___024root____Vm_traceActivitySetAll(vlSelf);
 }
 
 VL_ATTR_COLD void Vtb_main_test___024root___eval_static__TOP(Vtb_main_test___024root* vlSelf) {
@@ -23,6 +25,9 @@ VL_ATTR_COLD void Vtb_main_test___024root___eval_static__TOP(Vtb_main_test___024
     auto& vlSelfRef = std::ref(*vlSelf).get();
     // Body
     vlSelfRef.tb_main_test__DOT__CLK = 0U;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
 }
 
 VL_ATTR_COLD void Vtb_main_test___024root___eval_final(Vtb_main_test___024root* vlSelf) {
@@ -82,7 +87,6 @@ VL_ATTR_COLD void Vtb_main_test___024root___dump_triggers__stl(Vtb_main_test___0
 #endif  // VL_DEBUG
 
 VL_ATTR_COLD void Vtb_main_test___024root___stl_sequent__TOP__0(Vtb_main_test___024root* vlSelf);
-VL_ATTR_COLD void Vtb_main_test___024root____Vm_traceActivitySetAll(Vtb_main_test___024root* vlSelf);
 
 VL_ATTR_COLD void Vtb_main_test___024root___eval_stl(Vtb_main_test___024root* vlSelf) {
     (void)vlSelf;  // Prevent unused variable warning
@@ -333,6 +337,8 @@ VL_ATTR_COLD void Vtb_main_test___024root____Vm_traceActivitySetAll(Vtb_main_tes
     // Body
     vlSelfRef.__Vm_traceActivity[0U] = 1U;
     vlSelfRef.__Vm_traceActivity[1U] = 1U;
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    vlSelfRef.__Vm_traceActivity[3U] = 1U;
 }
 
 VL_ATTR_COLD void Vtb_main_test___024root___ctor_var_reset(Vtb_main_test___024root* vlSelf) {
@@ -346,6 +352,9 @@ VL_ATTR_COLD void Vtb_main_test___024root___ctor_var_reset(Vtb_main_test___024ro
     vlSelf->tb_main_test__DOT__move_pos = VL_RAND_RESET_I(4);
     vlSelf->tb_main_test__DOT__move_req = VL_RAND_RESET_I(1);
     vlSelf->tb_main_test__DOT__out = VL_RAND_RESET_I(2);
+    vlSelf->tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0;
+    vlSelf->tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0;
+    vlSelf->tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0;
     vlSelf->tb_main_test__DOT__DUT__DOT__state = VL_RAND_RESET_I(3);
     vlSelf->tb_main_test__DOT__DUT__DOT__next_state = VL_RAND_RESET_I(3);
     vlSelf->tb_main_test__DOT__DUT__DOT__board_reg = VL_RAND_RESET_I(18);
@@ -361,7 +370,7 @@ VL_ATTR_COLD void Vtb_main_test___024root___ctor_var_reset(Vtb_main_test___024ro
     vlSelf->tb_main_test__DOT__DUT__DOT__updateCell__DOT____Vlvbound_hf936dbe7__0 = VL_RAND_RESET_I(2);
     vlSelf->__Vtrigprevexpr___TOP__tb_main_test__DOT__CLK__0 = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigprevexpr___TOP__tb_main_test__DOT__nRST__0 = VL_RAND_RESET_I(1);
-    for (int __Vi0 = 0; __Vi0 < 2; ++__Vi0) {
+    for (int __Vi0 = 0; __Vi0 < 4; ++__Vi0) {
         vlSelf->__Vm_traceActivity[__Vi0] = 0;
     }
 }

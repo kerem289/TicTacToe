@@ -22,10 +22,54 @@ module tb_main_test;
     always #(10) CLK = ~CLK;
 
     task print_board();
+        @(posedge CLK);
+        #1;
         begin
-            $display(" [%d|%d|%d] ", board[0], board[1], board[2]);
-            $display(" [%d|%d|%d] ", board[3], board[4], board[5]);
-            $display(" [%d|%d|%d] ", board[6], board[7], board[8]);
+            byte var_1 = ".";
+            byte var_2 = ".";
+            byte var_3 = ".";
+            for(int i = 0; i < 9; i++) begin
+                if(i%3 == 0) begin
+                    if(board[i] == 1) begin
+                        var_1 = "X";
+                    end
+                    if (board[i] == 2) begin
+                        var_1 = "O";
+                    end
+                    if (board[i] == 0) begin
+                        var_1 = ".";
+                    end
+                end else if(i % 3 == 1) begin
+                    if(board[i] == 1) begin
+                        var_2 = "X";
+                    end
+                    if (board[i] == 2) begin
+                        var_2 = "O";
+                    end
+                    if (board[i] == 0) begin
+                        var_2 = ".";
+                    end
+                end else if(i % 3 == 2) begin
+                    if(board[i] == 1) begin
+                        var_3 = "X";
+                    end
+                    if (board[i] == 2) begin
+                        var_3 = "O";
+                    end
+                    if (board[i] == 0) begin
+                        var_3 = ".";
+                    end
+                end
+                if (i % 3 == 2) begin
+                    $display(" [%c|%c|%c] ", var_1, var_2, var_3);
+                    var_1 = ".";
+                    var_2 = ".";
+                    var_3 = ".";
+                end
+            end
+            //$display(" [%d|%d|%d] ", board[0], board[1], board[2]);
+            //$display(" [%d|%d|%d] ", board[3], board[4], board[5]);
+            //$display(" [%d|%d|%d] ", board[6], board[7], board[8]);
             $display("----------------");
             $display("game done: %d", game_done); // is not updating on time, fix this
         end

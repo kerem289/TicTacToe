@@ -20,6 +20,9 @@ class alignas(VL_CACHE_LINE_BYTES) Vtb_main_test___024root final : public Verila
     CData/*3:0*/ tb_main_test__DOT__move_pos;
     CData/*0:0*/ tb_main_test__DOT__move_req;
     CData/*1:0*/ tb_main_test__DOT__out;
+    CData/*7:0*/ tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1;
+    CData/*7:0*/ tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2;
+    CData/*7:0*/ tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3;
     CData/*2:0*/ tb_main_test__DOT__DUT__DOT__state;
     CData/*2:0*/ tb_main_test__DOT__DUT__DOT__next_state;
     IData/*17:0*/ tb_main_test__DOT__DUT__DOT__board_reg;
@@ -38,7 +41,7 @@ class alignas(VL_CACHE_LINE_BYTES) Vtb_main_test___024root final : public Verila
     CData/*0:0*/ __VactContinue;
     IData/*31:0*/ tb_main_test__DOT__DUT__DOT__checkWin__DOT__unnamedblk3__DOT__j;
     IData/*31:0*/ __VactIterCount;
-    VlUnpacked<CData/*0:0*/, 2> __Vm_traceActivity;
+    VlUnpacked<CData/*0:0*/, 4> __Vm_traceActivity;
     VlDelayScheduler __VdlySched;
     VlTriggerScheduler __VtrigSched_h7481cc82__0;
     VlTriggerVec<1> __VstlTriggered;

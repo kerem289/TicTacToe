@@ -14,6 +14,7 @@ void Vtb_main_test___024root___eval_initial(Vtb_main_test___024root* vlSelf) {
     VL_DEBUG_IF(VL_DBG_MSGF("+    Vtb_main_test___024root___eval_initial\n"); );
     auto& vlSelfRef = std::ref(*vlSelf).get();
     // Body
+    vlSelfRef.__Vm_traceActivity[1U] = 1U;
     Vtb_main_test___024root___eval_initial__TOP__Vtiming__0(vlSelf);
     Vtb_main_test___024root___eval_initial__TOP__Vtiming__1(vlSelf);
     vlSelfRef.__Vtrigprevexpr___TOP__tb_main_test__DOT__CLK__0 
@@ -55,46 +56,171 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         39);
+                                                         83);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__nRST = 1U;
     VL_WRITEF_NX("[TB] --- System Reset Asserted & Released ---\n",0);
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         65);
+                                                         109);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         66);
+                                                         110);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__nRST = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         68);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         112);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     __Vtask_tb_main_test__DOT__play_move__2__pos = 5U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         47);
+                                                         91);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_pos = __Vtask_tb_main_test__DOT__play_move__2__pos;
     vlSelfRef.tb_main_test__DOT__move_req = 1U;
     VL_WRITEF_NX("[TB] Playing Move: Player %s at Position %2#\n",0,
@@ -104,39 +230,163 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         52);
+                                                         96);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_req = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         54);
+                                                         98);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         55);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         99);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     __Vtask_tb_main_test__DOT__play_move__4__pos = 4U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         47);
+                                                         91);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_pos = __Vtask_tb_main_test__DOT__play_move__4__pos;
     vlSelfRef.tb_main_test__DOT__move_req = 1U;
     VL_WRITEF_NX("[TB] Playing Move: Player %s at Position %2#\n",0,
@@ -146,39 +396,163 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         52);
+                                                         96);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_req = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         54);
+                                                         98);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         55);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         99);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     __Vtask_tb_main_test__DOT__play_move__6__pos = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         47);
+                                                         91);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_pos = __Vtask_tb_main_test__DOT__play_move__6__pos;
     vlSelfRef.tb_main_test__DOT__move_req = 1U;
     VL_WRITEF_NX("[TB] Playing Move: Player %s at Position %2#\n",0,
@@ -188,39 +562,163 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         52);
+                                                         96);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_req = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         54);
+                                                         98);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         55);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         99);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     __Vtask_tb_main_test__DOT__play_move__8__pos = 0xaU;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         47);
+                                                         91);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_pos = __Vtask_tb_main_test__DOT__play_move__8__pos;
     vlSelfRef.tb_main_test__DOT__move_req = 1U;
     VL_WRITEF_NX("[TB] Playing Move: Player %s at Position %2#\n",0,
@@ -230,39 +728,163 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         52);
+                                                         96);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_req = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         54);
+                                                         98);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         55);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         99);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     __Vtask_tb_main_test__DOT__play_move__10__pos = 8U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         47);
+                                                         91);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_pos = __Vtask_tb_main_test__DOT__play_move__10__pos;
     vlSelfRef.tb_main_test__DOT__move_req = 1U;
     VL_WRITEF_NX("[TB] Playing Move: Player %s at Position %2#\n",0,
@@ -272,39 +894,163 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         52);
+                                                         96);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_req = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         54);
+                                                         98);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         55);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         99);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     __Vtask_tb_main_test__DOT__play_move__12__pos = 5U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         47);
+                                                         91);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_pos = __Vtask_tb_main_test__DOT__play_move__12__pos;
     vlSelfRef.tb_main_test__DOT__move_req = 1U;
     VL_WRITEF_NX("[TB] Playing Move: Player %s at Position %2#\n",0,
@@ -314,39 +1060,163 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         52);
+                                                         96);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_req = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         54);
+                                                         98);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         55);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         99);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     __Vtask_tb_main_test__DOT__play_move__14__pos = 3U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         47);
+                                                         91);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_pos = __Vtask_tb_main_test__DOT__play_move__14__pos;
     vlSelfRef.tb_main_test__DOT__move_req = 1U;
     VL_WRITEF_NX("[TB] Playing Move: Player %s at Position %2#\n",0,
@@ -356,39 +1226,163 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         52);
+                                                         96);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_req = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         54);
+                                                         98);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         55);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         99);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     __Vtask_tb_main_test__DOT__play_move__16__pos = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         47);
+                                                         91);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_pos = __Vtask_tb_main_test__DOT__play_move__16__pos;
     vlSelfRef.tb_main_test__DOT__move_req = 1U;
     VL_WRITEF_NX("[TB] Playing Move: Player %s at Position %2#\n",0,
@@ -398,45 +1392,170 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         52);
+                                                         96);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_req = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         54);
+                                                         98);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         55);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         99);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         78);
+                                                         122);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     VL_WRITEF_NX("%1#\n",0,1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
     __Vtask_tb_main_test__DOT__play_move__18__pos = 2U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         47);
+                                                         91);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_pos = __Vtask_tb_main_test__DOT__play_move__18__pos;
     vlSelfRef.tb_main_test__DOT__move_req = 1U;
     VL_WRITEF_NX("[TB] Playing Move: Player %s at Position %2#\n",0,
@@ -446,34 +1565,158 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         52);
+                                                         96);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     vlSelfRef.tb_main_test__DOT__move_req = 0U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         54);
+                                                         98);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
     co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
                                                          nullptr, 
                                                          "@(posedge tb_main_test.CLK)", 
                                                          "tb/tb_main_test.sv", 
-                                                         55);
-    VL_WRITEF_NX(" [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n [%1#|%1#|%1#] \n----------------\ngame done: %1#\n",0,
-                 2,(3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 2U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 4U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 6U)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                           >> 8U)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xaU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0xcU)),
-                 2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                          >> 0xeU)),2,(3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
-                                             >> 0x10U)),
+                                                         99);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VtrigSched_h7481cc82__0.trigger(0U, 
+                                                         nullptr, 
+                                                         "@(posedge tb_main_test.CLK)", 
+                                                         "tb/tb_main_test.sv", 
+                                                         25);
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    co_await vlSelfRef.__VdlySched.delay(1ULL, nullptr, 
+                                         "tb/tb_main_test.sv", 
+                                         26);
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 4U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 2U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    if ((1U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((2U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((0U == (3U & vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 6U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 8U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xaU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xcU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0xeU)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    }
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    if ((1U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x58U;
+    }
+    if ((2U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x4fU;
+    }
+    if ((0U == (3U & (vlSelfRef.tb_main_test__DOT__DUT__DOT__board_reg 
+                      >> 0x10U)))) {
+        vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    }
+    VL_WRITEF_NX(" [%c|%c|%c] \n",0,8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1,
+                 8,(IData)(vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2),
+                 8,vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3);
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_1 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_2 = 0x2eU;
+    vlSelfRef.tb_main_test__DOT__print_board__Vstatic__unnamedblk1__DOT__var_3 = 0x2eU;
+    VL_WRITEF_NX("----------------\ngame done: %1#\n",0,
                  1,(6U == (IData)(vlSelfRef.tb_main_test__DOT__DUT__DOT__state)));
-    VL_FINISH_MT("tb/tb_main_test.sv", 81, "");
+    VL_FINISH_MT("tb/tb_main_test.sv", 125, "");
+    vlSelfRef.__Vm_traceActivity[2U] = 1U;
 }
 
 VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__1(Vtb_main_test___024root* vlSelf) {
@@ -491,7 +1734,7 @@ VL_INLINE_OPT VlCoroutine Vtb_main_test___024root___eval_initial__TOP__Vtiming__
     }
 }
 
-void Vtb_main_test___024root___act_sequent__TOP__0(Vtb_main_test___024root* vlSelf);
+void Vtb_main_test___024root___act_comb__TOP__0(Vtb_main_test___024root* vlSelf);
 
 void Vtb_main_test___024root___eval_act(Vtb_main_test___024root* vlSelf) {
     (void)vlSelf;  // Prevent unused variable warning
@@ -499,18 +1742,18 @@ void Vtb_main_test___024root___eval_act(Vtb_main_test___024root* vlSelf) {
     VL_DEBUG_IF(VL_DBG_MSGF("+    Vtb_main_test___024root___eval_act\n"); );
     auto& vlSelfRef = std::ref(*vlSelf).get();
     // Body
-    if ((1ULL & vlSelfRef.__VactTriggered.word(0U))) {
-        Vtb_main_test___024root___act_sequent__TOP__0(vlSelf);
+    if ((5ULL & vlSelfRef.__VactTriggered.word(0U))) {
+        Vtb_main_test___024root___act_comb__TOP__0(vlSelf);
     }
 }
 
 extern const VlUnpacked<CData/*2:0*/, 256> Vtb_main_test__ConstPool__TABLE_h3b9b025f_0;
 extern const VlUnpacked<CData/*0:0*/, 256> Vtb_main_test__ConstPool__TABLE_h1768c23e_0;
 
-VL_INLINE_OPT void Vtb_main_test___024root___act_sequent__TOP__0(Vtb_main_test___024root* vlSelf) {
+VL_INLINE_OPT void Vtb_main_test___024root___act_comb__TOP__0(Vtb_main_test___024root* vlSelf) {
     (void)vlSelf;  // Prevent unused variable warning
     Vtb_main_test__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
-    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtb_main_test___024root___act_sequent__TOP__0\n"); );
+    VL_DEBUG_IF(VL_DBG_MSGF("+    Vtb_main_test___024root___act_comb__TOP__0\n"); );
     auto& vlSelfRef = std::ref(*vlSelf).get();
     // Init
     CData/*7:0*/ __Vtableidx1;
@@ -547,8 +1790,10 @@ void Vtb_main_test___024root___eval_nba(Vtb_main_test___024root* vlSelf) {
     // Body
     if ((3ULL & vlSelfRef.__VnbaTriggered.word(0U))) {
         Vtb_main_test___024root___nba_sequent__TOP__0(vlSelf);
-        vlSelfRef.__Vm_traceActivity[1U] = 1U;
-        Vtb_main_test___024root___act_sequent__TOP__0(vlSelf);
+        vlSelfRef.__Vm_traceActivity[3U] = 1U;
+    }
+    if ((7ULL & vlSelfRef.__VnbaTriggered.word(0U))) {
+        Vtb_main_test___024root___act_comb__TOP__0(vlSelf);
     }
 }
 
