@@ -24,7 +24,7 @@ module update_cell (
 
     always_ff @(posedge CLK or negedge nRST) begin
         if (!nRST) begin
-            board_out <= '{default: EMPTY};
+            board_out <= 18'b0;
             updated   <= 1'b0;
         end else if (move_valid) begin
             board_out           <= board_in;

@@ -52,18 +52,18 @@ module main (
 
     always_ff @(posedge CLK or negedge nRST) begin
         if (!nRST) begin
-            state          <= IDLE;
-            board_reg      <= '{default: 2'b00};
+            state <= IDLE;
+            board_reg <= 18'b0;
             current_player <= 1'b0; // Player X starts
-            out            <= 2'b00;
+            out <= 2'b00;
         end else begin
             state <= next_state;
 
             case (state)
                 IDLE: begin
-                    board_reg      <= '{default: 2'b00};
+                    board_reg <= 18'b0;
                     current_player <= 1'b0;
-                    out            <= 2'b00;
+                    out <= 2'b00;
                 end
 
                 WAIT_UPDATE: begin
@@ -86,7 +86,7 @@ module main (
     end
 
     always_comb begin
-        next_state    = state;
+        next_state = state;
         update_signal = 1'b0;
 
         case (state)
@@ -97,14 +97,14 @@ module main (
             X_PLAY: begin
                 if (move_req) begin
                     update_signal = 1'b1;
-                    next_state    = WAIT_UPDATE;
+                    next_state = WAIT_UPDATE;
                 end
             end
 
             O_PLAY: begin
                 if (move_req) begin
                     update_signal = 1'b1;
-                    next_state    = WAIT_UPDATE;
+                    next_state = WAIT_UPDATE;
                 end
             end
 
