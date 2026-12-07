@@ -12,21 +12,18 @@ module check_win (
         win_comb = 2'b00;
         board_full = 1'b0;
 
-        // 1. Check Row Win Conditions: (0,1,2), (3,4,5), (6,7,8)
         for (int i = 0; i <= 6; i += 3) begin
             if (board[i] != 2'b00 && board[i] == board[i+1] && board[i+1] == board[i+2]) begin
                 win_comb = board[i];
             end
         end
 
-        // 2. Check Column Win Conditions: (0,3,6), (1,4,7), (2,5,8)
         for (int i = 0; i <= 2; i++) begin
             if (board[i] != 2'b00 && board[i] == board[i+3] && board[i+3] == board[i+6]) begin
                 win_comb = board[i];
             end
         end
 
-        // 3. Check Diagonal Win Conditions: (0,4,8) and (2,4,6)
         if (board[0] != 2'b00 && board[0] == board[4] && board[4] == board[8]) begin
             win_comb = board[0];
         end
@@ -42,12 +39,11 @@ module check_win (
                 end
             end
             if (board_full) begin
-                win_comb = 2'b11; // 2'b11 indicates a tie
+                win_comb = 2'b11; // 2'b11 a tie
             end
         end
     end
 
-    // Sequential output register
     always_ff @(posedge CLK or negedge nRST) begin
         if (!nRST) begin
             q <= 2'b00;
