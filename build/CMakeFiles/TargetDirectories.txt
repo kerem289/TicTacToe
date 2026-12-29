@@ -1,0 +1,3 @@
+/home/kerem/tic-tac-toe/build/CMakeFiles/tic.dir
+/home/kerem/tic-tac-toe/build/CMakeFiles/edit_cache.dir
+/home/kerem/tic-tac-toe/build/CMakeFiles/rebuild_cache.dir

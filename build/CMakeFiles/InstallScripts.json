@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/kerem/tic-tac-toe/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,127 +1,116 @@
 module tb_main_test;
 
-    logic CLK = 0, nRST;
-    logic [3:0] move_pos;
-    logic move_req;
-    logic [8:0][1:0] board;
-    logic [1:0] out;
-    logic turn_out;
-    logic game_done; // when game is done
+    // Standard Input (stdin) file descriptor in Verilog/SystemVerilog
+    localparam int STDIN = 32'h8000_0000;
+
+    logic              CLK = 0;
+    logic              nRST;
+    logic [3:0]        move_pos;
+    logic              move_req;
+    logic [8:0][1:0]   board;
+    logic [1:0]        out;
+    logic              turn_out;
+    logic              game_done;
+    
+    string             line_buf; 
+    int                user_pos;
+    int                chars_read;
+    int                scan_cnt;
 
     main DUT (
-        .CLK (CLK),
-        .nRST (nRST),
-        .move_pos (move_pos),
-        .move_req (move_req),
-        .board (board),
-        .out (out),
-        .turn_out (turn_out),
+        .CLK       (CLK),
+        .nRST      (nRST),
+        .move_pos  (move_pos),
+        .move_req  (move_req),
+        .board     (board),
+        .out       (out),
+        .turn_out  (turn_out),
         .game_done (game_done)
     );
 
+    // Clock generation
     always #(10) CLK = ~CLK;
 
+    function automatic byte get_symbol(input logic [1:0] val, input int idx);
+        case (val)
+            2'b01:   return "X";
+            2'b10:   return "O";
+            default: return 8'("0" + idx);
+        endcase
+    endfunction
+
     task print_board();
-        @(posedge CLK);
-        #1;
-        begin
-            byte var_1 = ".";
-            byte var_2 = ".";
-            byte var_3 = ".";
-            for(int i = 0; i < 9; i++) begin
-                if(i%3 == 0) begin
-                    if(board[i] == 1) begin
-                        var_1 = "X";
-                    end
-                    if (board[i] == 2) begin
-                        var_1 = "O";
-                    end
-                    if (board[i] == 0) begin
-                        var_1 = ".";
-                    end
-                end else if(i % 3 == 1) begin
-                    if(board[i] == 1) begin
-                        var_2 = "X";
-                    end
-                    if (board[i] == 2) begin
-                        var_2 = "O";
-                    end
-                    if (board[i] == 0) begin
-                        var_2 = ".";
-                    end
-                end else if(i % 3 == 2) begin
-                    if(board[i] == 1) begin
-                        var_3 = "X";
-                    end
-                    if (board[i] == 2) begin
-                        var_3 = "O";
-                    end
-                    if (board[i] == 0) begin
-                        var_3 = ".";
-                    end
-                end
-                if (i % 3 == 2) begin
-                    $display(" [%c|%c|%c] ", var_1, var_2, var_3);
-                    var_1 = ".";
-                    var_2 = ".";
-                    var_3 = ".";
-                end
-            end
-            //$display(" [%d|%d|%d] ", board[0], board[1], board[2]);
-            //$display(" [%d|%d|%d] ", board[3], board[4], board[5]);
-            //$display(" [%d|%d|%d] ", board[6], board[7], board[8]);
-            $display("----------------");
-            $display("game done: %d", game_done); // is not updating on time, fix this
+        $display("\n  +---+---+---+");
+        for (int i = 0; i < 9; i += 3) begin
+            $display("  | %c | %c | %c |",
+                     get_symbol(board[i],   i),
+                     get_symbol(board[i+1], i+1),
+                     get_symbol(board[i+2], i+2));
+            $display("  +---+---+---+");
         end
     endtask
 
     task reset_dut();
-        begin
-            nRST     = 1'b0;
-            move_pos = 4'd0;
-            move_req = 1'b0;
-            @(posedge CLK);
-            nRST     = 1'b1;
-            $display("[TB] --- System Reset Asserted & Released ---");
-        end
+        nRST     = 1'b0;
+        move_pos = 4'd0;
+        move_req = 1'b0;
+        @(posedge CLK);
+        @(posedge CLK);
+        nRST     = 1'b1;
+        @(posedge CLK);
     endtask
 
     task play_move(input logic [3:0] pos);
-        begin
-            @(posedge CLK);
-            move_pos = pos; // move request position
-            move_req = 1'b1; // request move
-            $display("[TB] Playing Move: Player %s at Position %d",
-                     (turn_out == 1'b0) ? "X" : "O", pos); // which player playing where
-            @(posedge CLK);
-            move_req = 1'b0;
-            @(posedge CLK);
-            @(posedge CLK);
-            print_board();
-        end
+        @(posedge CLK);
+        move_pos = pos;
+        move_req = 1'b1;
+
+        @(posedge CLK);
+        move_req = 1'b0;
+
+
+        repeat (3) @(posedge CLK);
+        #1;
     endtask
 
-
     initial begin
-        $fflush();
-        nRST = 1'b0;
         reset_dut();
-        @(posedge CLK);
-        @(posedge CLK);
-        nRST = 1'b1;
-        @(posedge CLK);
+
+        $display("   WELCOME TO VERILOG TIC-TAC-TOE!       ");
         print_board();
-        play_move(5); // X (1) to 5
-        play_move(4); // O (0) to 4
-        play_move(1); // X to 1
-        play_move(10); // nothing
-        play_move(8); // O to 8
-        play_move(5); // nothing happens
-        play_move(3); // X to 3
-        play_move(0); // O to 0 and win (game_done = 0 for some reason?)
-        @(posedge CLK);
-        $display("%d", game_done); // this prints game_done = 1
-        play_move(2); // should not be possible, X to 2 (board does not update)
+
+        while (!game_done) begin
+            $write("\n[Player %s] Enter move position (0-8): ", (turn_out == 1'b0) ? "X" : "O");
+            $fflush();
+
+            chars_read = $fgets(line_buf, STDIN);
+
+            if (chars_read == 0) begin
+                $display("\nEOF detected. Exiting game...");
+                $finish;
+            end
+
+            scan_cnt = $sscanf(line_buf, "%d", user_pos);
+
+            if (scan_cnt != 1 || user_pos < 0 || user_pos > 8) begin
+                $display("  [!] Invalid input! Please enter a number between 0 and 8.");
+            end else if (board[user_pos] != 2'b00) begin
+                $display("  [!] Position %0d is already taken! Pick an empty spot.", user_pos);
+            end else begin
+                play_move(user_pos[3:0]);
+                print_board();
+            end
+        end
+
+        case (out)
+            2'b01:   $display("PLAYER X WINS");
+            2'b10:   $display("PLAYER O WINS!");
+            2'b11:   $display("IT'S A DRAW!");
+            default: $display("GAME OVER!");
+        endcase
+
         $finish;
     end
+
 endmodule
+
